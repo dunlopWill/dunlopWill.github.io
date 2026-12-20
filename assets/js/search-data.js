@@ -23,21 +23,14 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "dropdown-repos",
-              title: "repos",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/repos/";
-              },
-            },{id: "dropdown-web",
-              title: "web",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/web/";
-              },
-            },{id: "post-automate-the-small-stuff",
+        },{id: "nav-dev",
+          title: "dev",
+          description: "Portfolio of curiosity and hobby projects (my professional projects are generally private proprietary software)",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/dev/";
+          },
+        },{id: "post-automate-the-small-stuff",
         
           title: "automate the small stuff",
         
@@ -122,26 +115,80 @@ ninja.data = [{
           section: "News",},{id: "news-obtained-certificate-of-completion-from-anthropic-for-introduction-to-subagents",
           title: 'obtained certificate of completion from anthropic for introduction to subagents',
           description: "",
-          section: "News",},{id: "projects-browser-extensions",
-          title: 'Browser Extensions',
+          section: "News",},{id: "news-scaffold-an-ai-agent-skill-with-this-new-cli-written-in-rust",
+          title: 'Scaffold an AI agent skill with this new CLI written in Rust',
+          description: "",
+          section: "News",},{id: "news-introducing-xlscript-the-new-programming-language-you-already-know-how-to-write",
+          title: 'Introducing xlscript. The new programming language you already know how to write',
+          description: "",
+          section: "News",},{id: "news-vs-code-editor-support-for-xlscript-via-extension",
+          title: 'VS Code editor support for xlscript via extension',
+          description: "",
+          section: "News",},{id: "projects-bbshark",
+          title: 'bbshark',
+          description: "Rust",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/bbshark/";
+            },},{id: "projects-firefox-browser-add-on",
+          title: 'Firefox Browser Add-on',
           description: "TypeScript, JavaScript, web-ext",
           section: "Projects",handler: () => {
               window.location.href = "/projects/browser_extension/";
-            },},{id: "projects-mcp-servers",
-          title: 'MCP Servers',
+            },},{id: "projects-fastaccountant-mcp-server",
+          title: 'FastAccountant MCP Server',
           description: "Python, FastMCP, Docker, AI, LLMs",
           section: "Projects",handler: () => {
               window.location.href = "/projects/mcp_servers/";
-            },},{id: "projects-ms-office-web-add-ins",
-          title: 'MS Office Web Add-ins',
+            },},{id: "projects-my-blog",
+          title: 'My blog',
+          description: "Ruby, Jekyll",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/my_blog/";
+            },},{id: "projects-excel-add-in",
+          title: 'Excel Add-in',
           description: "Office.js, FluentUI, React, TypeScript, JavaScript, Python, FastAPI, SQL",
           section: "Projects",handler: () => {
               window.location.href = "/projects/office_web_add_ins/";
-            },},{id: "projects-static-web-sites",
-          title: 'Static Web Sites',
-          description: "Wordpress, Wix, HTML, CSS, JavaScript, Ruby, Jekyll, mkdocs",
+            },},{id: "projects-pycountant",
+          title: 'PyCountant',
+          description: "Python, PyPi",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/static_sites/";
+              window.location.href = "/projects/pycountant/";
+            },},{id: "projects-pycountant-documentation",
+          title: 'PyCountant Documentation',
+          description: "mkdocs",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/pycountant_docs/";
+            },},{id: "projects-scaffold-agent-skill",
+          title: 'scaffold-agent-skill',
+          description: "Rust",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/scaffold/";
+            },},{id: "projects-strata-nostra-website",
+          title: 'Strata Nostra Website',
+          description: "Wordpress",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/strata_nostra/";
+            },},{id: "projects-tech-bash-website",
+          title: 'tech+bash Website',
+          description: "HTML, CSS, JavaScript, Ruby, Jekyll",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/tech_n_bash/";
+            },},{id: "projects-xlscript",
+          title: 'xlscript',
+          description: "Scripting language written in Python",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/xlscript/";
+            },},{id: "projects-xlscript-documentation",
+          title: 'xlscript Documentation',
+          description: "Zensical",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/xlscript_docs/";
+            },},{id: "projects-xlscript-vs-code-extension",
+          title: 'xlscript VS Code Extension',
+          description: "TypeScript, VS Code",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/xlscript_vscode_ext/";
             },},{id: "teaching-python-for-accountants",
           title: 'Python for Accountants',
           description: "",
