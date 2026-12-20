@@ -1,14 +1,12 @@
 ---
 layout: page
-title: Browser Extensions
+title: Firefox Browser Add-on
 description: TypeScript, JavaScript, web-ext
 img: assets/img/click-through.png
 importance: 2
-category: web
+category: extensions
 related_publications: false
 ---
-
-## Example - Firefox Browser Add-on
 
 [TableToCsv](https://addons.mozilla.org/en-US/firefox/addon/tabletocsv1/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search) is a Firefox Browser Add-on available on the Firefox marketplace for free.
 

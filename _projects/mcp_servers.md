@@ -1,18 +1,16 @@
 ---
 layout: page
-title: MCP Servers
+title: FastAccountant MCP Server
 description: Python, FastMCP, Docker, AI, LLMs
 img: assets/img/fastaccountant-mcp.png
 importance: 4
-category: web
+category: ai
 related_publications: false
 ---
 
-## Model Context Protocol (MCP)
+### FastAccountant MCP
 
 The Model Context Protocol (MCP) is an open that standard that allows AI models to connect to external data sources and tools through a standardized interface.
-
-### FastAccountant MCP
 
 I build and deploy MCP servers. For example the FastAccountant MCP server, which provides tools to help speed up accounting tasks like converting currencies.
 
