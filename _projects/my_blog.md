@@ -5,7 +5,6 @@ description: Ruby, Jekyll
 img: assets/img/7.png
 importance: 3
 category: web
-related_publications: false
+redirect: /blog
 ---
 
-<iframe width="560" height="315" src="https://willdunlop.me/blog/" allowfullscreen></iframe>
