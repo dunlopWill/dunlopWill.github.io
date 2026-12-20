@@ -1,11 +1,11 @@
 ---
 layout: page
-title: web
-permalink: /web/
-description: A small glimpse into my web development skills
-nav: false
-nav_order: 3
-display_categories: [ web ]
+title: dev
+permalink: /dev/
+description: Portfolio of curiosity and hobby projects (my professional projects are generally private proprietary software)
+nav: true
+nav_order: 4
+display_categories: [ ai, clis, extensions, languages, packages, web ]
 horizontal: false
 ---
 

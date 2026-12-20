@@ -1,14 +1,12 @@
 ---
 layout: page
-title: MS Office Web Add-ins
+title: Excel Add-in
 description: Office.js, FluentUI, React, TypeScript, JavaScript, Python, FastAPI, SQL
-img: https://learn.microsoft.com/en-us/office/dev/add-ins/images/addins-overview.png
+img: /assets/img/excel-add-in.png
 importance: 1
-category: web
+category: extensions
 related_publications: false
 ---
-
-## Example - Excel Add-in
 
 Office Web Add-in that extends Excel with an interactive task pane and custom functions.
 
@@ -25,28 +23,3 @@ Office Web Add-in that extends Excel with an interactive task pane and custom fu
       </div>
     </div>
 </div>
-
-## Why are Web add-ins better than legacy solutions?
-
-[Office Add-ins](https://learn.microsoft.com/en-us/office/dev/add-ins/overview/office-add-ins#how-are-office-add-ins-different-from-com-and-vsto-add-ins) are web add-ins:
-
-![img](https://learn.microsoft.com/en-us/office/dev/add-ins/images/office-programmability-diagram.png)
-
-They provide the following advantages over add-ins built using VBA, COM, or VSTO:
-
-- **Cross-platform** support: Office Add-ins run in Office on the web, Windows, Mac, and iPad.
-- **Centralized deployment** and distribution: Admins can deploy Office Add-ins centrally across an organization.
-- **Easy access** via Microsoft Marketplace: You can make your solution available to a broad audience by submitting it to Microsoft Marketplace.
-- Based on standard **web technology**: You can use any library you like to build Office Add-ins.
-
-![img](https://learn.microsoft.com/en-us/office/dev/add-ins/images/why.png)
-
-## Which MS Office applications support Office Web Add-ins?
-
-- Excel
-- OneNote
-- Outlook
-- PowerPoint
-- Project
-- Visio
-- Web
